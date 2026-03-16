@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIT SPU - Movie Hub Premium</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@600&family=Sarabun:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://sitspu.com/img/Logo%20SPU%20SIT_Color.png" alt="SIT SPU Logo" height="50">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="movieDrop" data-bs-toggle="dropdown">ภาพยนตร์</a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow">
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal1">Avengers: Endgame</a></li>
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal2">Harry Potter 1</a></li>
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal3">Interstellar</a></li>
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal4">Titanic</a></li>
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#modal5">Spider-Man</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">ติดต่อเรา</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center text-white">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>สัมผัสโลกของภาพยนตร์สุดมันส์</h1>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <h2 class="text-center mb-5 text-white section-title">ภาพยนตร์แนะนำ</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="movie-card card h-100">
+                    <img src="https://upload.wikimedia.org/wikipedia/th/0/0d/Avengers_Endgame_poster.jpg" class="card-img-top" alt="Avengers">
+                    <div class="card-body text-center d-flex flex-column justify-content-end">
+                        <h5 class="card-title text-white">Avengers: Endgame</h5>
+                        <button class="btn btn-detail text-white mt-2" data-bs-toggle="modal" data-bs-target="#modal1">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="movie-card card h-100">
+                    <img src="https://potterstoryweb.com/wp-content/uploads/2016/05/Harry-Potter-And-The-Sorcerers-Stone.jpg" class="card-img-top" alt="Harry Potter">
+                    <div class="card-body text-center d-flex flex-column justify-content-end">
+                        <h5 class="card-title text-white">Harry Potter 1</h5>
+                        <button class="btn btn-detail text-white mt-2" data-bs-toggle="modal" data-bs-target="#modal2">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="movie-card card h-100">
+                    <img src="https://upload.wikimedia.org/wikipedia/th/b/bc/Interstellar_film_poster.jpg" class="card-img-top" alt="Interstellar">
+                    <div class="card-body text-center d-flex flex-column justify-content-end">
+                        <h5 class="card-title text-white">Interstellar</h5>
+                        <button class="btn btn-detail text-white mt-2" data-bs-toggle="modal" data-bs-target="#modal3">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="movie-card card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwA1ahFGN7R_8e_9wdIWREHeQzY7ET03wlxfhJ7_Trcfh4rnDkSGTx_y1QWmxHo2T1cGzTsM0DhFrOuPPL7OXhEoKZ9vzjzgxCN00-Zg&s=10" class="card-img-top" alt="Titanic">
+                    <div class="card-body text-center d-flex flex-column justify-content-end">
+                        <h5 class="card-title text-white">Titanic</h5>
+                        <button class="btn btn-detail text-white mt-2" data-bs-toggle="modal" data-bs-target="#modal4">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="movie-card card h-100">
+                    <img src="https://files.thaiware.site/movie/2021-11/images-poster/3017-21111810322733.jpg" class="card-img-top" alt="Spider-Man">
+                    <div class="card-body text-center d-flex flex-column justify-content-end">
+                        <h5 class="card-title text-white">Spider-Man: No Way Home</h5>
+                        <button class="btn btn-detail text-white mt-2" data-bs-toggle="modal" data-bs-target="#modal5">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content shadow-lg border-0">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">ติดต่อเรา</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4 text-dark">
+                    <form>
+                        <div class="mb-3 text-start">
+                            <label class="form-label">ชื่อ-นามสกุล</label>
+                            <input type="text" class="form-control" id="fullName" placeholder="กรอกชื่อ-นามสกุล" required>
+                        </div>
+                        <div class="mb-3 text-start">
+                            <label class="form-label">อีเมล</label>
+                            <input type="email" class="form-control" id="email" placeholder="example@email.com" required>
+                        </div>
+                        <div class="mb-3 text-start">
+                            <label class="form-label">ข้อความ</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="กรอกข้อความของคุณ..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-success px-4">ส่งข้อมูล</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark text-white border-danger">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title">Avengers: Endgame</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/th/0/0d/Avengers_Endgame_poster.jpg" class="img-fluid rounded mb-3" style="max-height: 400px;">
+                    <div class="text-start p-3">
+                        <p><strong>ผู้กำกับ:</strong> Anthony & Joe Russo</p>
+                        <p><strong>นักแสดงนำ:</strong> Robert Downey Jr., Chris Evans</p>
+                        <p><strong>เนื้อเรื่องย่อ:</strong> สงครามครั้งสุดท้ายเพื่อกอบกู้จักรวาลจากการดีดนิ้วของธานอส</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark text-white border-primary">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title">Harry Potter and the Sorcerer's Stone</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="https://potterstoryweb.com/wp-content/uploads/2016/05/Harry-Potter-And-The-Sorcerers-Stone.jpg" class="img-fluid rounded mb-3" style="max-height: 400px;">
+                    <div class="text-start p-3">
+                        <p><strong>ผู้กำกับ:</strong> Chris Columbus</p>
+                        <p><strong>นักแสดงนำ:</strong> Daniel Radcliffe, Emma Watson</p>
+                        <p><strong>เนื้อเรื่องย่อ:</strong> จุดเริ่มต้นการเดินทางในโลกเวทมนตร์ของเด็กชายผู้รอดชีวิต</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal3" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark text-white border-info">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title">Interstellar</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/th/b/bc/Interstellar_film_poster.jpg" class="img-fluid rounded mb-3" style="max-height: 400px;">
+                    <div class="text-start p-3">
+                        <p><strong>ผู้กำกับ:</strong> Christopher Nolan</p>
+                        <p><strong>นักแสดงนำ:</strong> Matthew McConaughey, Anne Hathaway</p>
+                        <p><strong>เนื้อเรื่องย่อ:</strong> การเดินทางข้ามกาลเวลาและอวกาศเพื่อหาบ้านใหม่ให้มนุษยชาติ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal4" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark text-white border-warning">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title">Titanic</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwA1ahFGN7R_8e_9wdIWREHeQzY7ET03wlxfhJ7_Trcfh4rnDkSGTx_y1QWmxHo2T1cGzTsM0DhFrOuPPL7OXhEoKZ9vzjzgxCN00-Zg&s=10" class="img-fluid rounded mb-3" style="max-height: 400px;">
+                    <div class="text-start p-3">
+                        <p><strong>ผู้กำกับ:</strong> James Cameron</p>
+                        <p><strong>นักแสดงนำ:</strong> Leonardo DiCaprio, Kate Winslet</p>
+                        <p><strong>เนื้อเรื่องย่อ:</strong> โศกนาฏกรรมความรักที่เกิดขึ้นบนเรือสำราญที่ไม่มีวันจม</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modal5" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content bg-dark text-white border-danger">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title">Spider-Man: No Way Home</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="https://files.thaiware.site/movie/2021-11/images-poster/3017-21111810322733.jpg" class="img-fluid rounded mb-3" style="max-height: 400px;">
+                    <div class="text-start p-3">
+                        <p><strong>ผู้กำกับ:</strong> Jon Watts</p>
+                        <p><strong>นักแสดงนำ:</strong> Tom Holland, Zendaya</p>
+                        <p><strong>เนื้อเรื่องย่อ:</strong> เมื่อตัวตนถูกเปิดเผย ปีเตอร์จึงต้องเผชิญกับภัยร้ายจากพหุจักรวาล</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="custom-footer text-center mt-5">
+        <div class="container py-4">
+            <div class="social-icons mb-3">
+                <a href="https://www.facebook.com" target="_blank" class="mx-3"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="https://www.instagram.com" target="_blank" class="mx-3"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="https://line.me" target="_blank" class="mx-3"><i class="fab fa-line fa-2x"></i></a>
+            </div>
+            <p class="mb-0 copyright-text">© 2025 Movie By 67135288</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
